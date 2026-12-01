@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "appVersion": "2.9.27",
+      "packageName": "public_Manage_1201",
+      "publishedAt": "2026-12-01",
+      "downloadUrl": "https://github.com/dimeta456/PIMS_Download/releases/download/2.9.27/public_Manage_1201.zip",
+      "mssqlDir": "Mssql_version",
+      "sqliteDir": "Sqllite_version"
+    },
+    {
       "appVersion": "2.9.22",
       "packageName": "public_Manage_1111",
       "publishedAt": "2026-11-11",
